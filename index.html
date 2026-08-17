@@ -1,203 +1,197 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>王保清 · 计算机科学博士 | 智算网络 · 云网络 · AI Infra</title>
-  <meta name="description" content="王保清 — 中国科学技术大学 计算机科学与技术 博士生。研究方向：智算网络、云网络与AI基础设施。" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="王保清，中国科学技术大学计算机科学与技术博士生，研究方向包括智算网络、云网络与 AI 基础设施。">
+  <title>王保清 | Baoqing Wang @ USTC</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div class="container">
-    <header>
-      <div class="avatar">王</div>
-
-      <div>
-        <h1>
-          王保清
-          <span style="font-size:13px;color:var(--muted);font-weight:500">
-            · 中国科学技术大学（博士生）
-          </span>
-        </h1>
-
-        <p class="lead">
-          研究方向：智算网络 · 云网络 · AI Infrastructure — 面向异构算力与算网协同的自适应调度与优化
-        </p>
-
-        <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
-          <a class="btn" href="#contact">联系我</a>
-          <a class="pill" href="#research">研究方向</a>
-          <a class="pill" href="https://github.com/your-github" target="_blank">Github</a>
-        </div>
+  <nav class="site-nav" aria-label="主导航">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#home">Baoqing Wang</a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="#contact">Contact</a>
       </div>
-    </header>
-
-    <div class="grid">
-      <main>
-        <section class="card" id="research">
-          <h2>研究简介</h2>
-          <p class="small">
-            我的研究聚焦在算力与网络的一体化优化：通过数据驱动的智能调度算法、异构资源管理与网络-aware 调度策略，提升大规模模型训练与在线推理的资源利用率与稳定性。当前工作包括负载波动性建模、算网协同策略设计与AI-Infra性能基准评测。
-          </p>
-        </section>
-
-        <section class="card" id="projects">
-          <h2>部分项目与成果</h2>
-          <ul class="projects small">
-            <li><strong>算网协同调度平台</strong> — 基于强化学习的异构算力调度器（包含仿真与线上验证模块）。</li>
-            <li><strong>工作负载波动性建模</strong> — 提出面向最大值敏感的波动性指标MCV，并用于资源聚合决策。</li>
-            <li><strong>AI-Infra 性能基准</strong> — 设计云上推理/训练场景的综合评测方法与脚本。</li>
-          </ul>
-        </section>
-
-        <section class="card" id="publications">
-          <h2>代表性论文</h2>
-
-          <ul class="small">
-            <li>
-              <strong>Baoqing Wang</strong>, *Gongming Zhao, *Hongli Xu, Shibo Wu, Zhuolong Yu, Jiawei Liu, Junhong Lu, Shaohui Xu, Fanjie Meng,
-              "Rethinking Cloud Optimization: Volatility-Driven for Better Outcomes", SIGCOMM'26.
-              <span class="ccf-a">[CCF A]</span>
-            </li>
-
-            <li>
-              <strong>Baoqing Wang</strong>, Long Li, Jing Yang, Jiawei Liu, *Gongming Zhao, Hongli Xu,
-              "Cloud Overbooking Optimization: Reducing Temporal Volatility through Spatial Workload Aggregation",
-              The 9th Asia-Pacific Workshop on Networking, 2025. (APNet'25，一作)
-              <span class="ccf-c">[CCF C]</span>
-            </li>
-
-            <li>
-              <strong>Baoqing Wang</strong>, Jiawei Liu, *Gongming Zhao, Jing Wen, Hongli Xu, Pengbo Wang,
-              "Multi-tenant Deployment with Anomaly Isolation in Public Clouds",
-              IEEE/ACM International Symposium on Quality of Service, 2025. (IWQoS'25 short paper, 一作)
-              <span class="ccf-b">[CCF B]</span>
-            </li>
-
-            <li>
-              Gongming Zhao, <strong>Baoqing Wang</strong>, Min Chen, *Hongli Xu, Jiawei Liu, Xuwei Yang, Liguang Xie, Yongqiang Yang, Ying Xiong,
-              "Meteor: High-Performance Control Message Delivery for Large-Scale Clouds", WWW'26.
-              (Acceptance Rate: 676/3370=20.1%)
-              <span class="ccf-a">[CCF A]</span>.
-            </li>
-
-            <li>
-              Jiawei Liu, Ji Qi, Gongming Zhao, Hongli Xu, <strong>Baoqing Wang</strong>, Chun-Jen Chung, Xuwei Yang, and Chunming Qiao,
-              "Scalable High-fidelity Cloud Network Validation via Hybrid Architecture",
-              Transactions on Computers, 2026. (TC'26, 学生二作)
-              <span class="ccf-a">[CCF A]</span>
-            </li>
-
-            <li>
-              Jing Yang, *Huaqing Tu, Gongming Zhao, Hongli Xu, <strong>Baoqing Wang</strong>, Long Li,
-              "Dynamic Hot Expert Replication with Load and Topology-Aware Joint Gating for Distributed MoE Inference",
-              IEEE/ACM International Symposium on Quality of Service (IWQoS), 2026.
-              (IWQoS'26 short paper, 学生二作)
-              <span class="ccf-b">[CCF B]</span>
-            </li>
-
-            <li>
-              Long Li, *Gongming Zhao, *Chu Xu, Hongli Xu, <strong>Baoqing Wang</strong>, Gangyi Luo.
-              Achieving High-Throughput and Reliable Cross-Cluster VPC Communication in Clouds.
-              IEEE/ACM Transactions on Networking. 2025. (TON'25, 学生二作)
-              <span class="ccf-a">[CCF A]</span>
-            </li>
-
-            <li>
-              Chun Huang, *Gongming Zhao, <strong>Baoqing Wang</strong>, Jiawei Liu, Hongli Xu, Gangyi Luo, Chu Xu.
-              Fossil: a Cost-Effective and Fault-Tolerant Task Placement Scheme for Geo-Distributed Clouds.
-              The 25th International Conference on Algorithms and Architectures for Parallel Processing, 2025.
-              (ICA3PP'25, 学生二作)
-              <span class="ccf-c">[CCF C]</span>
-            </li>
-
-            <li>
-              Long Li, <strong>Baoqing Wang</strong>, Jing Wen, *Gongming Zhao, Hongli Xu.
-              HiReC: High-Throughput and Reliable Cross-Cluster VPC Communication in Clouds.
-              IEEE/ACM International Symposium on Quality of Service, 2025. (IWQoS'25, 二作)
-              <span class="ccf-b">[CCF B]</span>
-            </li>
-
-            <li>
-              Jiawei Liu, *Gongming Zhao, *Hongli Xu, <strong>Baoqing Wang</strong>, Peng Yang, Chun-Jen Chung.
-              HifiCNet: High-Fidelity Cloud Network Validation Platform at Scale by Hybrid Architecture.
-              IEEE 32nd International Conference on Network Protocols, 2024. (ICNP'24, 学生二作)
-              <span class="ccf-b">[CCF B]</span>
-            </li>
-
-            <li>
-              Jiawei Liu, *Gongming Zhao, *Hongli Xu, Peng Yang, <strong>Baoqing Wang</strong>, Chunming Qiao.
-              Toward a Service Availability-Guaranteed Cloud Through VM Placement.
-              IEEE/ACM Transactions on Networking. 2024, 32(5): 3993-4008. (TON'24, 学生三作)
-              <span class="ccf-a">[CCF A]</span>
-            </li>
-          </ul>
-        </section>
-
-        <section class="card" id="teach">
-          <h2>荣誉奖项</h2>
-          <ul class="small">
-            <li>2025年中国科学技术大学元庆奖学金</li>
-            <li>2025年中国科学技术大学博士一等学业奖学金</li>
-            <li>APNet'25 Student Travel Award</li>
-            <li>2024年中国科学技术大学硕士二等学业奖学金</li>
-            <li>2023年中国科学技术大学硕士二等学业奖学金</li>
-          </ul>
-        </section>
-
-      </main>
-
-      <aside class="meta">
-        <div class="card">
-          <h2>联系方式</h2>
-          <div class="small">
-            <strong>邮箱</strong>:
-            <a class="link" href="mailto:your.email@ustc.edu.cn">your.email@ustc.edu.cn</a>
-          </div>
-
-          <div class="small">
-            <strong>Github</strong>:
-            <a class="link" href="https://github.com/your-github" target="_blank">github.com/your-github</a>
-          </div>
-
-          <div class="small">
-            <strong>个人主页 / 简历</strong>:
-            <a class="link" href="#">下载简历（PDF）</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <h2>教育背景</h2>
-          <p class="small">中国科学技术大学 — 计算机科学与技术（硕博连读，学术博士在读）</p>
-        </div>
-
-        <div class="card">
-          <h2>技能与工具</h2>
-          <p class="small">分布式系统 · 深度学习框架（PyTorch） · 强化学习 · 网络协议 · 性能测试与仿真 · Python/Go</p>
-        </div>
-
-        <div class="card">
-          <h2>社交</h2>
-          <p class="small">
-            <a class="link" href="https://scholar.google.com" target="_blank">Google Scholar</a>
-            ·
-            <a class="link" href="#">LinkedIn</a>
-          </p>
-        </div>
-      </aside>
     </div>
+  </nav>
 
-    <footer class="small" id="contact">
-      <div class="card">
-        <strong>开放合作</strong>
-        <p class="small">
-          欢迎就智算网络、云网络与AI基础设施方向的合作、代码复现或数据共享与我联系。项目合作、论文合写与导师推荐信事宜亦可邮件沟通。
-        </p>
-        <div style="margin-top:12px">&copy; 2025 王保清 · 中国科学技术大学</div>
+  <main class="page-shell">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">University of Science and Technology of China</p>
+        <h1>王保清 <span>Baoqing Wang</span></h1>
+        <p class="role">Ph.D. Candidate · Computer Science and Technology</p>
+        <p class="affiliation">中国科学技术大学 · 计算机科学与技术 · 博士研究生</p>
+        <p class="research-line">Intelligent Computing Networks · Cloud Networks · AI Infrastructure</p>
+
+        <div class="hero-links" aria-label="个人链接">
+          <span class="pending-link" title="请补充邮箱地址">Email 待补充</span>
+          <a href="https://github.com/BBQ-Warren" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="pending-link" title="请补充 Google Scholar 主页">Google Scholar 待补充</span>
+          <span class="pending-link" title="请提供简历 PDF 文件">CV 待补充</span>
+        </div>
       </div>
-    </footer>
-  </div>
+
+      <div class="profile-placeholder" role="img" aria-label="个人照片待补充">
+        <strong>BQW</strong>
+        <span>个人照片待补充</span>
+      </div>
+    </section>
+
+    <section class="content-section" id="about">
+      <h2>About me</h2>
+      <p>
+        I am a Ph.D. candidate in Computer Science and Technology at the University of Science and Technology of China (USTC).
+        My research focuses on the co-design of computing and networking systems, with particular interests in intelligent
+        scheduling, heterogeneous resource management, cloud networking, and infrastructure for large-scale AI workloads.
+      </p>
+      <p>
+        我目前在中国科学技术大学攻读计算机科学与技术博士学位。我的研究聚焦算力与网络的一体化优化，
+        通过数据驱动的智能调度、异构资源管理与网络感知策略，提升大规模模型训练和在线推理的资源利用率与系统稳定性。
+      </p>
+    </section>
+
+    <section class="content-section" id="education">
+      <h2>Education</h2>
+      <ul class="clean-list">
+        <li>
+          <strong>University of Science and Technology of China (USTC)</strong>
+          <span>计算机科学与技术，硕博连读，学术博士在读</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="content-section" id="research">
+      <h2>Research</h2>
+      <div class="research-items">
+        <article>
+          <h3>算网协同调度</h3>
+          <p>面向异构算力资源，研究融合网络状态与工作负载特征的自适应调度与资源聚合策略。</p>
+        </article>
+        <article>
+          <h3>工作负载波动性建模</h3>
+          <p>研究面向最大值敏感的波动性指标 MCV，并将其用于云资源聚合与过量预订决策。</p>
+        </article>
+        <article>
+          <h3>AI Infrastructure</h3>
+          <p>设计云上训练与推理场景的性能基准、仿真工具和综合评测方法。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="publications">
+      <div class="section-heading">
+        <h2>Selected Publications</h2>
+        <p>* indicates corresponding author.</p>
+      </div>
+
+      <div class="publication-list">
+        <article class="publication">
+          <h3>Rethinking Cloud Optimization: Volatility-Driven for Better Outcomes</h3>
+          <p><strong>Baoqing Wang</strong>, *Gongming Zhao, *Hongli Xu, Shibo Wu, Zhuolong Yu, Jiawei Liu, Junhong Lu, Shaohui Xu, Fanjie Meng</p>
+          <p class="venue">SIGCOMM 2026 <span class="ccf ccf-a">CCF A</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Accelerating Distributed Training through In-Network Aggregation and Route Selection</h3>
+          <p>Hongli Xu, <strong>Baoqing Wang</strong>, Jiawei Liu, *Gongming Zhao, Jin Fang, Junhong Lu, Chunming Qiao</p>
+          <p class="venue">IEEE Transactions on Computers, 2026 · 学生一作 <span class="ccf ccf-a">CCF A</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Meteor: High-Performance Control Message Delivery for Large-Scale Clouds</h3>
+          <p>Gongming Zhao, <strong>Baoqing Wang</strong>, Min Chen, *Hongli Xu, Jiawei Liu, Xuwei Yang, Liguang Xie, Yongqiang Yang, Ying Xiong</p>
+          <p class="venue">WWW 2026 · Acceptance rate: 676/3370 = 20.1% <span class="ccf ccf-a">CCF A</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Cloud Overbooking Optimization: Reducing Temporal Volatility through Spatial Workload Aggregation</h3>
+          <p><strong>Baoqing Wang</strong>, Long Li, Jing Yang, Jiawei Liu, *Gongming Zhao, Hongli Xu</p>
+          <p class="venue">APNet 2025 · 一作 <span class="ccf ccf-c">CCF C</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Multi-tenant Deployment with Anomaly Isolation in Public Clouds</h3>
+          <p><strong>Baoqing Wang</strong>, Jiawei Liu, *Gongming Zhao, Jing Wen, Hongli Xu, Pengbo Wang</p>
+          <p class="venue">IWQoS 2025 Short Paper · 一作 <span class="ccf ccf-b">CCF B</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Scalable High-fidelity Cloud Network Validation via Hybrid Architecture</h3>
+          <p>Jiawei Liu, Ji Qi, Gongming Zhao, Hongli Xu, <strong>Baoqing Wang</strong>, Chun-Jen Chung, Xuwei Yang, Chunming Qiao</p>
+          <p class="venue">IEEE Transactions on Computers, 2026 · 学生二作 <span class="ccf ccf-a">CCF A</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Dynamic Hot Expert Replication with Load and Topology-Aware Joint Gating for Distributed MoE Inference</h3>
+          <p>Jing Yang, *Huaqing Tu, Gongming Zhao, Hongli Xu, <strong>Baoqing Wang</strong>, Long Li</p>
+          <p class="venue">IWQoS 2026 Short Paper · 学生二作 <span class="ccf ccf-b">CCF B</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Achieving High-Throughput and Reliable Cross-Cluster VPC Communication in Clouds</h3>
+          <p>Long Li, *Gongming Zhao, *Chu Xu, Hongli Xu, <strong>Baoqing Wang</strong>, Gangyi Luo</p>
+          <p class="venue">IEEE/ACM Transactions on Networking, 2025 · 学生二作 <span class="ccf ccf-a">CCF A</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Fossil: A Cost-Effective and Fault-Tolerant Task Placement Scheme for Geo-Distributed Clouds</h3>
+          <p>Chun Huang, *Gongming Zhao, <strong>Baoqing Wang</strong>, Jiawei Liu, Hongli Xu, Gangyi Luo, Chu Xu</p>
+          <p class="venue">ICA3PP 2025 · 学生二作 <span class="ccf ccf-c">CCF C</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>HiReC: High-Throughput and Reliable Cross-Cluster VPC Communication in Clouds</h3>
+          <p>Long Li, <strong>Baoqing Wang</strong>, Jing Wen, *Gongming Zhao, Hongli Xu</p>
+          <p class="venue">IWQoS 2025 · 二作 <span class="ccf ccf-b">CCF B</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>HifiCNet: High-Fidelity Cloud Network Validation Platform at Scale by Hybrid Architecture</h3>
+          <p>Jiawei Liu, *Gongming Zhao, *Hongli Xu, <strong>Baoqing Wang</strong>, Peng Yang, Chun-Jen Chung</p>
+          <p class="venue">ICNP 2024 · 学生二作 <span class="ccf ccf-b">CCF B</span></p>
+        </article>
+
+        <article class="publication">
+          <h3>Toward a Service Availability-Guaranteed Cloud Through VM Placement</h3>
+          <p>Jiawei Liu, *Gongming Zhao, *Hongli Xu, Peng Yang, <strong>Baoqing Wang</strong>, Chunming Qiao</p>
+          <p class="venue">IEEE/ACM Transactions on Networking, 2024, 32(5): 3993–4008 · 学生三作 <span class="ccf ccf-a">CCF A</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="awards">
+      <h2>Awards</h2>
+      <ul class="clean-list award-list">
+        <li><time datetime="2025">2025</time><span>中国科学技术大学元庆奖学金</span></li>
+        <li><time datetime="2025">2025</time><span>中国科学技术大学博士一等学业奖学金</span></li>
+        <li><time datetime="2025">2025</time><span>APNet Student Travel Award</span></li>
+        <li><time datetime="2024">2024</time><span>中国科学技术大学硕士二等学业奖学金</span></li>
+        <li><time datetime="2023">2023</time><span>中国科学技术大学硕士二等学业奖学金</span></li>
+      </ul>
+    </section>
+
+    <section class="content-section contact-section" id="contact">
+      <h2>Contact</h2>
+      <p>欢迎就智算网络、云网络、AI 基础设施、代码复现与数据共享等方向交流合作。</p>
+      <dl class="contact-list">
+        <div><dt>Email</dt><dd>待补充</dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/BBQ-Warren" target="_blank" rel="noopener noreferrer">github.com/BBQ-Warren</a></dd></div>
+        <div><dt>CV</dt><dd>待提供 PDF 文件</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Baoqing Wang · University of Science and Technology of China</p>
+  </footer>
 </body>
 </html>
